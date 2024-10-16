@@ -7,5 +7,5 @@ _Summary_
 2. [Artificial Intelligence](https://github.com/victordevlin/IT115/wiki/Artificial-Intelligence)
 _Summary_
 
-[3. [Ways Our Online Data Can Be Compromised, And How To Minimize The Damage](https://github.com/victordevlin/IT115/wiki/Ways-Our-Online-Data-Can-Be-Compromised,-And-How-To-Minimize-The-Damage)
+3. [Ways Our Online Data Can Be Compromised, And How To Minimize The Damage](https://github.com/victordevlin/IT115/wiki/Ways-Our-Online-Data-Can-Be-Compromised,-And-How-To-Minimize-The-Damage)
 _Summary_
