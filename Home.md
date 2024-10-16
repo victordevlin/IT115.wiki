@@ -1,1 +1,11 @@
-Welcome to the IT115 wiki!
+# **Table Of Contents**
+---
+
+1. [Machine Learning](https://github.com/victordevlin/IT115/wiki/2nd-page)
+_Summary_
+
+2. [Artificial Intelligence](https://github.com/victordevlin/IT115/wiki/Artificial-Intelligence)
+_Summary_
+
+3. [Page 3](https://github.com/victordevlin/IT115/wiki/pg-3)
+_Summary_
