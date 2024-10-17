@@ -8,7 +8,7 @@ Below, you'll find simple steps to protect your personal data, actions to take i
 
 ### 10 Must-Know Tips For Keeping Your Personal Data Safe
 
-Here are some essential tips from the [Source Article link - National Cybersecurity Alliance](https://staysafeonline.org/resources/10-must-know-tips-for-keeping-your-personal-data-safe/) to help protect your personal data online:
+Here are some essential tips from the National Cybersecurity Alliance to help protect your personal data online:
 
 1. **Use Strong, Unique Passwords**  
    Make sure each account has a strong, unique password to reduce the risk of a breach affecting multiple accounts.
@@ -40,11 +40,12 @@ Here are some essential tips from the [Source Article link - National Cybersecur
 10. **Review Privacy Settings**  
     Regularly review and adjust the privacy settings on your accounts to control who has access to your data.
 
+[Source Article link](https://staysafeonline.org/resources/10-must-know-tips-for-keeping-your-personal-data-safe/) 
 ---
 
 ### What To Do When Your Data Is Breached
 
-If your data is compromised in a breach, the [Source Article link - National Cybersecurity Alliance](https://staysafeonline.org/resources/what-to-do-when-your-data-is-breached/) recommends the following steps:
+If your data is compromised in a breach, the National Cybersecurity Alliance recommends the following steps:
 
 1. **Change Your Passwords**  
    Immediately change the passwords for the affected accounts and any other accounts using the same or similar passwords.
@@ -63,12 +64,14 @@ If your data is compromised in a breach, the [Source Article link - National Cyb
    
 6. **Use Identity Theft Monitoring Services**  
    You may want to sign up for identity theft protection services, particularly if your Social Security number or sensitive information has been exposed.
+
+[Source Article link](https://staysafeonline.org/resources/what-to-do-when-your-data-is-breached/)
    
 ---
 
 ### How Data Breach Fatigue Can Impact Your Digital Health
 
-According to the [Source Article link - National Cybersecurity Alliance](https://staysafeonline.org/resources/how-data-breach-fatigue-can-impact-your-digital-health/), data breach fatigue is real, and it can negatively affect how we manage our online security. When we become desensitized to the constant news of breaches, we may let our guard down, stop taking preventative measures, or delay responding when our own data is compromised. Here’s how to combat this:
+According to the National Cybersecurity Alliance, data breach fatigue is real, and it can negatively affect how we manage our online security. When we become desensitized to the constant news of breaches, we may let our guard down, stop taking preventative measures, or delay responding when our own data is compromised. Here’s how to combat this:
 
 - **Stay Informed**  
   Keep yourself updated on the latest cybersecurity trends and threats to avoid falling victim to breach fatigue.
@@ -78,6 +81,8 @@ According to the [Source Article link - National Cybersecurity Alliance](https:/
   
 - **Adopt New Security Tools**  
   Take advantage of evolving security technologies, like MFA or VPNs, to strengthen your defenses.
+
+[Source Article link](https://staysafeonline.org/resources/how-data-breach-fatigue-can-impact-your-digital-health/)
 
 ---
 
