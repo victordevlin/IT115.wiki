@@ -1,7 +1,7 @@
 # **Table Of Contents**
 ---
 
-1. [Machine Learning](https://github.com/victordevlin/IT115/wiki/2nd-page)
+1. [Machine Learning](https://github.com/victordevlin/IT115/wiki/Machine-Learning)
 
 _Explanation of Machine Learning, Uses, and Ethical Challenges._
 
