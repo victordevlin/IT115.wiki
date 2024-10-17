@@ -41,6 +41,7 @@ Here are some essential tips from the National Cybersecurity Alliance to help pr
     Regularly review and adjust the privacy settings on your accounts to control who has access to your data.
 
 [Source Article link](https://staysafeonline.org/resources/10-must-know-tips-for-keeping-your-personal-data-safe/) 
+
 ---
 
 ### What To Do When Your Data Is Breached
